@@ -21,12 +21,15 @@ pool_strings = true
 
 # Named public records preserve the JavaScript compatibility API. Shared ESM/CJS
 # graphs each initialize the reactive owner and compatibility state once.
+[policy.resources]
+logical_work = 2000000000
+
+[execution]
+jobs = 1
 
 [delivery]
 mode = "single"
 host_modules = "embed"
 entry_names = "index.mjs"
 [delivery.entries]
-index = "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/ports/solidlil/src/package/index.lil"
-[execution]
-jobs = 1
+index = "../../src/package/index.lil"
